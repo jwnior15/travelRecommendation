@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TravelBloom</title>
+  </head>
+  <link rel="stylesheet" href="travel_recommendation.css" />
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./images/logo.png" alt="TravelBloom Logo" />
+        <span class="logo-text">TravelBloom</span>
+      </div>
+      <ul class="links">
+        <li><a href="travel_recommendation.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="search">
+        <div class="search-input">
+          <input
+            type="text"
+            id="input-search"
+            placeholder="Enter a destination or keyword"
+          />
+        </div>
+        <div class="search-button">
+          <button onclick="getRecommendation()">Search</button>
+          <button onclick="clearRecommendation()">Clear</button>
+        </div>
+      </div>
+    </nav>
+    <div id="container">
+      <div id="sidebar">
+        <div id="sidebar-content">
+          <img src="./images/whatsapp.png" alt="WhatsApp Logo" />
+          <img src="./images/instagram.png" alt="Instagram Logo" />
+          <img src="./images/facebook.png" alt="Facebook Logo" />
+          <img src="./images/twitter.png" alt="Twitter Logo" />
+        </div>
+      </div>
+      <div id="recommendation">
+        <h1>EXPLORE DREAM DESTINATIONS</h1>
+        <p class="description">
+          The Travel Recommendation App helps users explore popular travel
+          destinations through an interactive and user friendly interface. It
+          allows users to search for beaches, templates, countries, or specific
+          country names to view related cities along with images and
+          descriptions. The app dynamically fetches data from a structured JSON
+          file to display relevant results. It provides a simple and efficient
+          way to discover and plan travel destinations.
+        </p>
+        <button>Book Now</button>
+      </div>
+    </div>
+    <script src="travel_recommendation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,251 @@
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  background-color: #333;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  width: 50px;
+}
+.logo-text {
+  color: #fff;
+  font-size: 24px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+.links {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.links li {
+  margin: 0 10px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 100px;
+  margin: 5px;
+  width: 30%;
+}
+.search-input {
+  width: 50%;
+}
+.search-input input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+.search-button button {
+  border: none;
+  outline: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 100px;
+  padding: 5px 10px;
+}
+button:hover {
+  cursor: pointer;
+}
+body {
+  background-color: #333;
+  margin: 0;
+  background-image: image-set(
+    url("./images/background2.jpg") type("image/jpeg"),
+    url("./images/background2.avif") type("image/avif")
+  );
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+#container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+#sidebar {
+  width: 5%;
+}
+#recommendation {
+  width: 90%;
+}
+#sidebar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 20px;
+}
+#sidebar-content img {
+  width: 25px;
+}
+
+#recommendation h1 {
+  color: #fff;
+  font-size: 48px;
+  width: 50%;
+}
+#recommendation .description {
+  color: #fff;
+  font-size: 18px;
+  width: 50%;
+}
+#recommendation button {
+  border: none;
+  outline: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 100px;
+  padding: 5px 10px;
+}
+#team {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  gap: 30px;
+}
+#team img {
+  width: 30px;
+}
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.team-member p {
+  color: #fff;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+#contact {
+  width: 90%;
+  display: flex;
+  gap: 20px;
+}
+#contact-content h1 {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  gap: 20px;
+  color: #fff;
+  font-size: 48px;
+}
+#contact-content p {
+  color: #fff;
+  font-size: 18px;
+}
+#contact-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 50%;
+}
+#contact-form form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 80%;
+}
+#contact-form form input {
+  border: none;
+  outline: none;
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 5px 10px;
+  width: 100%;
+}
+#contact-form form textarea {
+  border: none;
+  outline: none;
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 5px 10px;
+  width: 100%;
+  height: 100px;
+}
+#contact-form form button {
+  border: none;
+  outline: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 5px 10px;
+  width: 100%;
+  padding: 5px 10px;
+}
+.recommendation-content {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 80%;
+  height: 100%;
+}
+
+.recommendation-item {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-around; */
+  flex-direction: column;
+  /* gap: 20px; */
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fff;
+  height: 100%;
+}
+.recommendation-item img {
+  width: 90%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  margin: 10px 0;
+}
+.recommendation-item .description-item {
+  width: 90%;
+  color: #333;
+  height: 100%;
+}
+.recommendation-item button {
+  border: none;
+  outline: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 5px 10px;
+  width: 50%;
+  margin: 5px 0;
+}
